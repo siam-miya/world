@@ -1,0 +1,29 @@
+
+.border {
+    border: 2px solid green;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 20px;
+}
+.country-visited {
+    background-color: green;
+}
+button {
+    padding: 15px 20px;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all linear 0.3s;
+    background-color: black;
+}
+button:hover {
+    background-color: gray;
+    color: white;
+}
+.btn {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
